@@ -41,11 +41,11 @@ Agregar en la escena un cubo, una esfera y un objeto de la Asset Store sobre un 
 
 ### Cubo y esfera con Ray Interactor
 
-<!-- Pega aquí el vídeo -->
+<img width="819" height="559" alt="xr-meta_1" src="https://github.com/user-attachments/assets/e9fa37d5-9f48-4cc6-90e6-9982757729bf" />
 
 ### Cacahuete con Direct Interactor
 
-<!-- Pega aquí el vídeo -->
+<img width="819" height="559" alt="xr-meta_2" src="https://github.com/user-attachments/assets/87fa0de2-028c-41d9-9688-e37b69f09569" />
 
 ## Recursos de terceros
 
